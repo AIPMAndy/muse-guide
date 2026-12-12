@@ -90,16 +90,44 @@ function renderMarkdown(str){
  return root;
 }
 
-fetch('data/library.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('目录HTTP '+r.status);return r.json();}).then(async d=>{
+const body=$('reader-body');
+function loadChapter(retrying=false){
+ $('chapter-prev').disabled=true;
+ $('chapter-next').disabled=true;
+ body.setAttribute('aria-busy','true');
+ body.replaceChildren(element('p','正在读取章节内容…'));
+ fetch('data/library.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('目录HTTP '+r.status);return r.json();}).then(async d=>{
  const chapters=d.chapters;knownSlugs=new Set(chapters.map(x=>x.slug));const u=new URL(location.href);const slug=u.searchParams.get('chapter')||chapters[0].slug;let index=chapters.findIndex(c=>c.slug===slug);if(index<0)index=0;
  const current=chapters[index];currentDocUrl=current.url;document.title=current.title+' | Muse Atlas';$('reader-title').textContent=current.title;
  $('github-source').href='https://github.com/AIPMAndy/muse-guide/blob/main/'+current.url;
  $('reader-nav').replaceChildren(...chapters.map(c=>{const a=element('a',String(c.n).padStart(2,'0')+'　'+c.title);a.href='read.html?chapter='+encodeURIComponent(c.slug);if(c.slug===current.slug){a.classList.add('active');a.setAttribute('aria-current','page');}return a;}));
  $('chapter-prev').disabled=index===0;$('chapter-next').disabled=index===chapters.length-1;
- $('chapter-prev').addEventListener('click',()=>location.href='read.html?chapter='+chapters[index-1].slug);
- $('chapter-next').addEventListener('click',()=>location.href='read.html?chapter='+chapters[index+1].slug);
+ $('chapter-prev').onclick=()=>location.href='read.html?chapter='+chapters[index-1].slug;
+ $('chapter-next').onclick=()=>location.href='read.html?chapter='+chapters[index+1].slug;
  if(!/^guides\/[0-9a-z-]+\.md$/.test(current.url))throw Error('章节路径异常');
  const r=await fetch(current.url,{cache:'no-store'});if(!r.ok)throw Error('章节HTTP '+r.status);
- $('reader-body').replaceChildren(renderMarkdown(await r.text()));
-}).catch(err=>{$('reader-body').replaceChildren(element('p','无法加载章节：'+err.message+'。可回到 GitHub 查看 Markdown 源码。'));});
+ const source=await r.text();
+ if(!source.trim())throw Error();
+ body.replaceChildren(renderMarkdown(source));
+ body.setAttribute('aria-busy','false');
+ if(retrying){
+   const start=body.querySelector('h1,h2,p')||body;
+   start.tabIndex=-1;
+   start.focus();
+ }
+ }).catch(()=>{
+   const message=element('div','这章暂时无法读取。请检查网络连接后重试，或从上方打开原文。');
+   message.className='load-note';
+   message.setAttribute('role','status');
+   const retry=element('button','重新加载本章');
+   retry.type='button';
+   retry.className='load-retry';
+   retry.addEventListener('click',()=>loadChapter(true));
+   message.append(retry);
+   body.replaceChildren(message);
+   body.setAttribute('aria-busy','false');
+   if(retrying)retry.focus();
+ });
+}
+loadChapter();
 })();

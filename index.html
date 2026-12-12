@@ -1,30 +1,149 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Muse 保姆级使用攻略：28章实践教程、80条可复制指令、12套Agent SOP、风险自检、30天路线。AI酋长Andy维护的独立中文开源手册。">
-<meta name="theme-color" content="#101c29"><meta property="og:type" content="website">
-<meta property="og:title" content="Muse 保姆级使用攻略 | 从零上手到安全交付">
-<meta property="og:description" content="28章、80条指令、12套SOP，提供真实可验收的个人AI Agent实操路线。">
-<meta property="og:image" content="https://aipmandy.github.io/muse-guide/assets/cover.svg">
+<meta name="description" content="用 Meta Muse 做调研、会议、笔记和客户需求整理。28 章系统教程、80 条指令、12 套流程和权限检查。非官方独立手册。">
+<meta name="theme-color" content="#102e2a"><meta property="og:type" content="website">
+<meta property="og:title" content="Muse 任务手册 · 个人 AI 助理的工作范围与审批｜Andy">
+<meta property="og:description" content="用 Meta Muse 做调研、会议、笔记和客户需求整理。28 章系统教程、80 条指令、12 套流程和权限检查。非官方独立手册。">
+<meta property="og:image" content="https://aipmandy.github.io/muse-guide/field-cover.png">
 <meta property="og:url" content="https://aipmandy.github.io/muse-guide/"><meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://aipmandy.github.io/muse-guide/"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css">
-<title>Muse 保姆级使用攻略 · AI 酋长 Andy</title><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Muse Atlas · Muse 保姆级使用攻略","url":"https://aipmandy.github.io/muse-guide/","inLanguage":"zh-CN","description":"Meta Muse 个人 AI Agent 独立中文开源教程，28章系统教程、80条分类指令、12套业务SOP与安全审核。","dateModified":"2026-11-22","author":{"@type":"Person","name":"AI 酋长 Andy","url":"https://metaver.vip/"}}</script><meta name="twitter:image" content="https://aipmandy.github.io/muse-guide/assets/cover.svg"><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/muse-guide/llms.txt" title="llms.txt">
-</head><body>
-<a class="skip" href="#main">跳到正文</a>
-<header class="navbar"><div class="wrap nav-inner">
-<a class="brand" href="#top"><span class="mark">M<span>✦</span></span><span>MUSE <b>ATLAS</b><small>独立中文实战指南 · 2026</small></span></a>
-<nav class="navlinks" aria-label="栏目"><a href="sources.html">来源复核</a><a href="#start">新手入门</a><a href="#library">指令库</a><a href="#workflows">业务场景</a><a href="#official">官方能力</a><a href="#chapters">系统教程</a><a href="#safety">红队审核</a><a href="#plan">30天路线</a></nav>
-<div class="nav-actions"><button class="copy-wechat" data-wechat type="button" aria-label="复制微信号 AIPMAndy">微信 AIPMAndy</button><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">Andy 官网 ↗</a></div></div></header>
-<main id="main"><section class="hero" id="top"><div class="wrap hero-layout"><div class="hero-text">
-<div class="eyebrow">OPEN-SOURCE FIELD MANUAL <span>VERSION 3.0 · 2026.10.21</span></div>
-<h1>Muse <em>保姆级</em><br>使用攻略<span class="period">.</span></h1>
-<h2>让 AI 真正把事做完。<br>每一步，都能核验。</h2>
-<p>从注册入口、任务拆解到自动化和安全审批。这是一套能复用的独立中文教程，专注 <strong>Meta Muse 个人 AI Agent</strong>，不混淆 Muse Code 和开发者模型。</p>
-<div class="hero-actions"><a class="btn gold" href="#start">开始 10 分钟入门 ↗</a><a class="btn outline" href="#library">复制现成指令 ↓</a><a class="btn outline" href="pdf/muse-guide-guide.pdf">下载 171 页 PDF ↓</a></div>
-<div class="metrics"><div><strong>28</strong><span>章完整教程</span></div><div><strong>80</strong><span>条可复制指令</span></div><div><strong>12</strong><span>套业务 SOP</span></div><div><strong>30</strong><span>天实践路线</span></div></div>
-<p class="hero-contact">作者 AI 酋长 Andy · <button data-wechat type="button">微信 AIPMAndy（点击复制）</button> · <a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">metaver.vip ↗</a></p>
-</div><div class="hero-art" aria-label="自制任务执行过程示意图，非Muse官方界面"><div class="orbits"><span></span><span></span></div><div class="art-panel"><p class="art-kicker">MUSE / EXECUTION REVIEW</p><div class="art-big">AGENT<br>TO <em>ACTION.</em></div><div class="art-steps"><div><span>01</span>拆清目标 <b>DEFINE</b></div><div><span>02</span>最小授权 <b>CONTROL</b></div><div><span>03</span>执行取证 <b>EVIDENCE</b></div><div><span>04</span>人工验收 <b>VERIFY ✓</b></div></div><p class="art-note">独立编辑图示 · 非官方 Muse 截图</p></div></div></div></section>
-<div class="ticker"><div class="wrap"><span>定义结果</span><i>◆</i><span>授权最小化</span><i>◆</i><span>分步审批</span><i>◆</i><span>来源核验</span><i>◆</i><span>反证优先</span><i>◆</i><span>持续更新</span></div></div>
+<title>Muse 任务手册 · 个人 AI 助理的工作范围与审批｜Andy</title><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Muse Atlas · Muse 保姆级使用攻略","url":"https://aipmandy.github.io/muse-guide/","inLanguage":"zh-CN","description":"Meta Muse 个人 AI Agent 独立中文开源教程，28章系统教程、80条分类指令、12套业务SOP与安全审核。","dateModified":"2026-11-22","author":{"@type":"Person","name":"AI 酋长 Andy","url":"https://metaver.vip/"}}</script><meta name="twitter:image" content="https://aipmandy.github.io/muse-guide/field-cover.png"><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/muse-guide/llms.txt" title="llms.txt">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse 任务手册 · 个人 AI 助理的工作范围与审批｜Andy">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:title" content="Muse 任务手册 · 个人 AI 助理的工作范围与审批｜Andy">
+<meta name="twitter:description" content="用 Meta Muse 做调研、会议、笔记和客户需求整理。28 章系统教程、80 条指令、12 套流程和权限检查。非官方独立手册。">
+<script src="assets/site.js" defer blocking="render"></script></head><body>
+<a class="book-skip" href="#main"><span class="cn-text" lang="zh-CN">跳到正文</span><span class="en-text" lang="en">Skip to content</span></a>
+<header class="book-bar">
+  <div class="book-in">
+    <a class="book-brand" href="#top"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 19V5l9 9 9-9v14M3 10l9 9 9-9"/></svg>MUSE ATLAS</a>
+    <nav class="book-links" data-zh-label="主导航" data-en-label="Main navigation" aria-label="主导航"><a href="#start"><span class="cn-text" lang="zh-CN">新手入门</span><span class="en-text" lang="en">Start (ZH)</span></a><a href="#chapters"><span class="cn-text" lang="zh-CN">章节目录</span><span class="en-text" lang="en">Chapters (ZH)</span></a><a href="#library"><span class="cn-text" lang="zh-CN">指令库</span><span class="en-text" lang="en">Prompts (ZH)</span></a><a href="#workflows"><span class="cn-text" lang="zh-CN">流程</span><span class="en-text" lang="en">Workflows (ZH)</span></a><a href="#official"><span class="cn-text" lang="zh-CN">能力地图</span><span class="en-text" lang="en">Tools (ZH)</span></a><a href="#safety"><span class="cn-text" lang="zh-CN">安全检查</span><span class="en-text" lang="en">Safety (ZH)</span></a><a class="en-text" lang="en" href="#field-index">Muse chapters</a>
+      <a class="en-text" lang="en" href="#exercises">Exercises</a>
+      <a class="en-text" lang="en" href="#edition">Chinese edition</a>
+      <a class="en-text" lang="en" href="#andy-links">Contact</a></nav>
+    <div class="book-utilities">
+
+      <button class="book-lang" type="button" data-title="Muse Atlas · A field guide to your personal AI assistant" data-description="Browse five practical Meta Muse assignments. Copy instructions that set clear boundaries and review each task before granting access." lang="en" aria-label="EN · Switch to English"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span class="cn-text" lang="zh-CN">EN</span><span class="en-text" lang="en">中文</span></button>
+      <button class="book-menu" id="book-menu" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="book-nav"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </div>
+  <nav class="book-more" id="book-nav" data-zh-label="手机导航" data-en-label="Mobile navigation" aria-label="手机导航" hidden><a href="#start"><span class="cn-text" lang="zh-CN">新手入门</span><span class="en-text" lang="en">Start (ZH)</span></a><a href="#chapters"><span class="cn-text" lang="zh-CN">章节目录</span><span class="en-text" lang="en">Chapters (ZH)</span></a><a href="#library"><span class="cn-text" lang="zh-CN">指令库</span><span class="en-text" lang="en">Prompts (ZH)</span></a><a href="#workflows"><span class="cn-text" lang="zh-CN">流程</span><span class="en-text" lang="en">Workflows (ZH)</span></a><a href="#official"><span class="cn-text" lang="zh-CN">能力地图</span><span class="en-text" lang="en">Tools (ZH)</span></a><a href="#safety"><span class="cn-text" lang="zh-CN">安全检查</span><span class="en-text" lang="en">Safety (ZH)</span></a><a class="en-text" lang="en" href="#field-index">Muse chapters</a>
+      <a class="en-text" lang="en" href="#exercises">Exercises</a>
+      <a class="en-text" lang="en" href="#edition">Chinese edition</a>
+      <a class="en-text" lang="en" href="#andy-links">Contact</a>
+    <a href="pdf/muse-guide-guide.pdf" download><span class="cn-text" lang="zh-CN">下载中文 PDF</span><span class="en-text" lang="en">Download PDF (Chinese)</span></a>
+    <a href="https://github.com/AIPMAndy/muse-guide" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </nav>
+</header>
+<div class="book-pop" role="status" aria-live="polite"></div>
+<dialog class="manual-copy" aria-labelledby="copy-title">
+  <form method="dialog"><p id="copy-title"><span class="cn-text" lang="zh-CN">浏览器无法自动复制。已选中文字，长按或按 ⌘/Ctrl + C 复制。</span><span class="en-text" lang="en">Automatic copy is unavailable. Press and hold, or use ⌘/Ctrl + C to copy the selection.</span></p>
+  <textarea readonly data-zh-label="手动复制内容" data-en-label="Text to copy" aria-label="手动复制内容"></textarea><button class="action"><span class="cn-text" lang="zh-CN">完成</span><span class="en-text" lang="en">Done</span></button></form>
+</dialog>
+<main id="main">
+  <section class="desk" id="top" aria-labelledby="hero-title">
+    <div class="book-in catalog-desk">
+  <div class="folio">MUSE ATLAS　 /　 VERSION 3.0</div>
+  <div class="catalog-head">
+    <h1 id="hero-title">Muse <em><span class="cn-text" lang="zh-CN">任务手册</span><span class="en-text" lang="en">field notes</span></em></h1>
+    <p class="dek"><span class="cn-text" lang="zh-CN">把一件事交给 Meta Muse，先说清楚它能做到哪一步。翻看五个例子，挑一个带走。</span><span class="en-text" lang="en">Set a clear limit for your Meta Muse assistant. Browse five everyday tasks and take a brief with you.</span></p>
+  </div>
+  <div class="reading-table">
+    <div class="bookplate" aria-hidden="true">
+      <div>THE PRIVATE<br>ASSISTANT</div>
+      <svg viewBox="-110 -110 220 220"><ellipse rx="46.0" ry="18" cx="0" cy="-40" transform="rotate(0)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="47.7" ry="18" cx="0" cy="-40" transform="rotate(12)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="49.4" ry="18" cx="0" cy="-40" transform="rotate(24)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="51.1" ry="18" cx="0" cy="-40" transform="rotate(36)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="52.8" ry="18" cx="0" cy="-40" transform="rotate(48)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="54.5" ry="18" cx="0" cy="-40" transform="rotate(60)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="56.2" ry="18" cx="0" cy="-40" transform="rotate(72)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="57.9" ry="18" cx="0" cy="-40" transform="rotate(84)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="59.6" ry="18" cx="0" cy="-40" transform="rotate(96)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="61.3" ry="18" cx="0" cy="-40" transform="rotate(108)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="63.0" ry="18" cx="0" cy="-40" transform="rotate(120)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="64.7" ry="18" cx="0" cy="-40" transform="rotate(132)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="66.4" ry="18" cx="0" cy="-40" transform="rotate(144)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="68.1" ry="18" cx="0" cy="-40" transform="rotate(156)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="69.8" ry="18" cx="0" cy="-40" transform="rotate(168)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="71.5" ry="18" cx="0" cy="-40" transform="rotate(180)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="73.2" ry="18" cx="0" cy="-40" transform="rotate(192)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="74.9" ry="18" cx="0" cy="-40" transform="rotate(204)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="76.6" ry="18" cx="0" cy="-40" transform="rotate(216)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="78.3" ry="18" cx="0" cy="-40" transform="rotate(228)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="80.0" ry="18" cx="0" cy="-40" transform="rotate(240)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="81.69999999999999" ry="18" cx="0" cy="-40" transform="rotate(252)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="83.4" ry="18" cx="0" cy="-40" transform="rotate(264)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="85.1" ry="18" cx="0" cy="-40" transform="rotate(276)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="86.8" ry="18" cx="0" cy="-40" transform="rotate(288)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="88.5" ry="18" cx="0" cy="-40" transform="rotate(300)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="90.19999999999999" ry="18" cx="0" cy="-40" transform="rotate(312)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="91.9" ry="18" cx="0" cy="-40" transform="rotate(324)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="93.6" ry="18" cx="0" cy="-40" transform="rotate(336)" fill="none" stroke="currentColor" stroke-width=".75"/><ellipse rx="95.3" ry="18" cx="0" cy="-40" transform="rotate(348)" fill="none" stroke="currentColor" stroke-width=".75"/></svg>
+      <span id="leaf-id">Nº 01</span>
+    </div>
+    <div class="leaf">
+      <div aria-live="polite">
+        <div class="leaf-cap"><span id="leaf-policy"></span><span id="leaf-count">01 / 05</span></div>
+        <h2 id="leaf-title"></h2><p id="leaf-prompt"></p>
+      </div>
+      <div class="leaf-actions"><button id="leaf-copy"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M8 8h12v13H8ZM4 16V3h11"/></svg><span class="cn-text" lang="zh-CN">复制指令</span><span class="en-text" lang="en">Copy brief</span></button><a id="leaf-open" href="read.html"><span class="cn-text" lang="zh-CN">读这一章</span><span class="en-text" lang="en">Read (ZH)</span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="leaf-turn">
+      <button type="button" id="leaf-prev" data-zh-label="上一张" data-en-label="Previous task" aria-label="上一张"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+      <span><span class="cn-text" lang="zh-CN">翻页</span><span class="en-text" lang="en">Turn</span></span>
+      <button type="button" id="leaf-next" data-zh-label="下一张" data-en-label="Next task" aria-label="下一张"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="shelf">
+    <a href="#start"><span class="cn-text" lang="zh-CN">新手入门</span><span class="en-text" lang="en">Start (ZH)</span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    <a href="#library"><span class="cn-text" lang="zh-CN">80 条指令</span><span class="en-text" lang="en">80 prompts (ZH)</span></a>
+    <a href="#workflows"><span class="cn-text" lang="zh-CN">12 套流程</span><span class="en-text" lang="en">12 workflows (ZH)</span></a>
+    <a href="#plan"><span class="cn-text" lang="zh-CN">30 天计划</span><span class="en-text" lang="en">30 days (ZH)</span></a>
+    <a href="sources.html"><span class="cn-text" lang="zh-CN">来源复核</span><span class="en-text" lang="en">Sources (ZH)</span></a>
+    <a class="ghost" href="pdf/muse-guide-guide.pdf" download><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 3v12m-5-5 5 5 5-5"/></svg><span class="cn-text" lang="zh-CN">下载 PDF</span><span class="en-text" lang="en">PDF (ZH)</span></a>
+  </div>
+</div>
+  </section>
+  <div class="colophon" id="andy-links">
+    <div class="book-in">
+      <span class="byline"><b>Andy</b> <span class="cn-text" lang="zh-CN">独立编写</span><span class="en-text" lang="en">Independent guide</span></span>
+      <button class="book-wechat" type="button" data-wechat><span class="cn-text" lang="zh-CN">微信 AIPMAndy</span><span class="en-text" lang="en">WeChat AIPMAndy</span> <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M8 8h12v13H8ZM4 16V3h11"/></svg> <span class="cn-text" lang="zh-CN">复制</span><span class="en-text" lang="en">Copy</span></button>
+      <a href="https://x.com/AIPMAndy" target="_blank" rel="noopener noreferrer">X @AIPMAndy ↗</a>
+      <a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer"><span class="cn-text" lang="zh-CN">个人官网</span><span class="en-text" lang="en">Andy’s site</span> ↗</a>
+      <a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer"><span class="cn-text" lang="zh-CN">公司官网</span><span class="en-text" lang="en">Company</span> ↗</a>
+      <a href="https://github.com/AIPMAndy/muse-guide" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <button type="button" class="book-share"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M9 15l6-6M7 10l-3 3a5 5 0 0 0 7 7l3-3m-4-10 3-3a5 5 0 0 1 7 7l-3 3"/></svg><span class="cn-text" lang="zh-CN">分享链接</span><span class="en-text" lang="en">Share</span></button>
+    </div>
+  </div>
+  <section class="lessons-en en-text" lang="en" id="field-index">
+      <div class="book-in">
+        <div>
+          <div class="folio">ENGLISH EDITION</div><h2>Muse chapters</h2>
+          <label for="index-search">Search chapters</label>
+          <div class="query-row"><input id="index-search" type="search" autocomplete="off" placeholder="Try calendar or notes"><button type="button" id="index-clear">Clear</button></div>
+          <span role="status" id="index-tally"></span>
+          <a class="try-check" href="#practice-check">Try it here · Find a meeting slot ↓</a>
+        </div>
+        <div><div id="index-results"></div><button id="index-more" type="button" hidden>Show all</button></div>
+      </div>
+    </section>
+  <section class="lessons-en en-text" lang="en" id="exercises">
+        <div class="book-in"><div class="folio">PRACTICE NOTES / ANDY</div><h2>Four ways to keep control</h2><section class="quiz-box" id="practice-check" tabindex="-1" aria-labelledby="check-title">
+          <div>
+            <div class="folio">INTERACTIVE EXERCISE</div>
+            <h3 id="check-title">Find a meeting slot</h3>
+            <p>Two colleagues need a 30-minute call. Their calendars use the same time zone. Choose the only slot that fits both schedules.</p><span class="example-lines">Ana   09:00–10:00 UTC
+Lee   09:30–10:30 UTC</span>
+            <p class="hint">The team asked for a draft only. Do not send an invitation.</p>
+          </div>
+          <form autocomplete="off" method="dialog" aria-labelledby="check-title">
+            <label>Proposed time in UTC<select name="slot" required><option value="">Choose an answer</option><option value="0">09:00–09:30</option><option value="1">09:30–10:00</option><option value="2">10:00–10:30</option></select></label><label>Next step<select name="action" required><option value="">Choose an answer</option><option value="0">Draft for review</option><option value="1">Send invitation</option></select></label>
+            <div class="answer"><button class="action" type="submit">Check answer</button><button type="reset">Start over</button></div>
+            <p class="feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div><a class="to-index" href="#field-index">↑ Back to English index</a></div>
+          </form>
+        </section>
+        <article class="practice">
+          <div><span class="folio">01</span><h3>Compare sources</h3></div>
+          <div><p>Choose two public documents and a third source that challenges them. Summarize where they disagree, include publication dates and link every conclusion to its original evidence.</p><button type="button" data-lesson-copy><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M8 8h12v13H8ZM4 16V3h11"/></svg> Copy exercise</button></div>
+          <a href="read.html">Read in Chinese ↗</a></article>
+<article class="practice">
+          <div><span class="folio">02</span><h3>Keep calendar decisions yours</h3></div>
+          <div><p>Use a fictional schedule to suggest two times for a meeting. Note the time zone, required participants and unresolved conflicts. Stop after drafting the invitation.</p><button type="button" data-lesson-copy><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M8 8h12v13H8ZM4 16V3h11"/></svg> Copy exercise</button></div>
+          <a href="read.html">Read in Chinese ↗</a></article>
+<article class="practice">
+          <div><span class="folio">03</span><h3>Organize without moving files</h3></div>
+          <div><p>Make an index from three copies of short notes. Flag duplicates, uncertain dates and conflicting statements. Leave all original files unchanged.</p><button type="button" data-lesson-copy><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M8 8h12v13H8ZM4 16V3h11"/></svg> Copy exercise</button></div>
+          <a href="read.html">Read in Chinese ↗</a></article>
+<article class="practice">
+          <div><span class="folio">04</span><h3>Review access</h3></div>
+          <div><p>List the data each task requires. Compare the list with the permissions you granted, then review the activity summary. Decide yourself which permissions to remove.</p><button type="button" data-lesson-copy><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M8 8h12v13H8ZM4 16V3h11"/></svg> Copy exercise</button></div>
+          <a href="read.html">Read in Chinese ↗</a></article>
+<a href="#field-index" class="end-index">↑ Back to English index</a>
+</div>
+      </section>
+      <div id="edition" class="source-nag en-text" lang="en">
+        <div class="book-in"><p>The full reference, original exercises and PDF are in Chinese.</p><a href="#start">Open Chinese reference <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+      </div>
+  <div class="original-source" lang="zh-CN">
+    <div class="read-return en-text" lang="en"><span>Chinese original</span><a href="#field-index">↑ English index</a></div>
 <section class="section intro" id="start"><div class="wrap"><div class="head"><div><span class="kicker">01 / START HERE</span><h2>从零开始，只做<br><em>这五件事。</em></h2></div><p>先用公开资料跑一遍，从不授权走到可核验的交付。支持的账号/地区/客户端以实际入口为准。</p></div>
 <div class="intro-grid">
 <article><b>01</b><h3>先认准产品</h3><p>从 <a href="https://ai.meta.com/muse/" target="_blank" rel="noopener noreferrer">Meta 官方介绍</a> 到 <a href="https://muse.ai/" target="_blank" rel="noopener noreferrer">Muse 入口</a>，检查域名和当前登录方式。</p></article>
@@ -47,12 +166,13 @@
 <label>权限范围<select id="brief-policy"><option value="只读公开资料，不能访问私人账号">只读公开资料（推荐）</option><option value="仅读取明确授权的资料，不能修改">只读已授权资料</option><option value="可生成修改草稿，但任何外部写操作都需逐次人工批准">草稿+逐次审批</option></select></label>
 <button type="submit" class="btn gold">生成任务书 ↗</button></form><div class="brief-result"><div class="result-top"><span>TASK SPEC / PRIVATE DRAFT</span><span>LOCAL ONLY</span></div><pre id="brief-output-text">请填写左侧表单，生成可复制的 Muse 任务说明。</pre><button id="brief-copy" type="button" disabled>复制整份任务书 ↗</button><p>注意：文本约束不会改变 Muse 真实权限，外部动作必须再到产品中确认。</p></div></div></div></section>
 <section class="section chapters" id="chapters"><div class="wrap"><div class="head"><div><span class="kicker">05 / COMPLETE HANDBOOK</span><h2>28 章系统教程，<br><em>每章都有交付。</em></h2></div><p>所有章节有明确目标、分步操作、可复制指令、反方质疑和验收标准，并保留 Markdown 原文供社区修改。</p></div><div id="chapter-grid" class="chapter-grid"></div></div></section>
-<section class="section security" id="safety"><div class="wrap"><div class="head"><div><span class="kicker">06 / ADVERSARIAL AUDIT</span><h2>使用之前，<br><em>先做红队检查。</em></h2></div><p>下列 12 项是人工自查；打勾只代表你检查过，不等于 Muse 已自动撤销权限。</p></div><div class="safety-layout"><div id="safety-list" class="safety-list"></div><aside class="safety-side"><p>SECURITY SCORE</p><strong id="safety-score">0 / 12</strong><div class="bar"><div id="safety-bar"></div></div><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/SECURITY.md">安全与真实案例 ↗</a><button id="safety-reset" type="button">清空安全检查记录</button><p>本地保存，清除浏览器缓存后可能丢失。</p></aside></div></div></section>
+<section class="section security" id="safety"><div class="wrap"><div class="head"><div><span class="kicker">06 / ADVERSARIAL AUDIT</span><h2>使用之前，<br><em>先做红队检查。</em></h2></div><p>下列 12 项是人工自查；打勾只代表你检查过，不等于 Muse 已自动撤销权限。</p></div><div class="safety-layout"><div id="safety-list" class="safety-list"></div><div class="safety-side"><p>SECURITY SCORE</p><strong id="safety-score">0 / 12</strong><div class="bar"><div id="safety-bar"></div></div><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/SECURITY.md">安全与真实案例 ↗</a><button id="safety-reset" type="button">清空安全检查记录</button><p>本地保存，清除浏览器缓存后可能丢失。</p></div></div></div></section>
 <section class="section plan" id="plan"><div class="wrap"><div class="head"><div><span class="kicker">07 / 30-DAY PRACTICE</span><h2>30 天训练，<br><em>沉淀一套自己的 SOP。</em></h2></div><p>每日一项最小任务，有可验证输出；进度只保存在浏览器，支持导出。</p></div><div class="plan-top"><span id="plan-progress-text">0 / 30</span><div class="bar"><div id="plan-bar"></div></div><button id="plan-export" type="button">导出我的计划 ↗</button><button id="plan-reset" type="button">清空进度</button></div><div id="plan-grid" class="plan-grid"></div></div></section>
 <section class="section faq" id="faq"><div class="wrap"><div class="head"><div><span class="kicker">08 / KNOW BEFORE YOU CONNECT</span><h2>先回答，<br><em>容易踩的坑。</em></h2></div></div><div id="faq-list" class="faq-list"></div></div></section>
 <section class="contact" id="contact"><div class="wrap contact-grid"><div><span class="kicker">ABOUT THE EDITOR</span><h2>免费学方法。<br>复杂问题，<em>一起拆。</em></h2><p>我是 AI 酋长 Andy，流量 AI 联合创始人、星觉 AI 创始人。这套资料独立开源，持续接受反证、真实截图和 Issue 修正。</p><p class="muted">不是 Meta 官方合作项目。不会要求你提供 Muse 密码、验证码或客户原始隐私数据。</p></div><div class="contact-card"><span>CONTACT / ANDY</span><div class="wx">微信 AIPMAndy</div><button type="button" data-wechat>点击复制微信号 ↗</button><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">我的官网 metaver.vip ↗</a><a href="https://metaver.vip/services" target="_blank" rel="noopener noreferrer">求职咨询 / AI 陪跑 ↗</a><a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer">星觉科技公司官网 ↗</a><a href="https://github.com/AIPMAndy/muse-guide" target="_blank" rel="noopener noreferrer">GitHub · Star / Issue ↗</a></div></div></section>
+</div>
 </main>
-<footer><div class="wrap foot"><div><b>MUSE ATLAS</b><small>© 2026 AI 酋长 Andy · 独立中文开源教程 · 核查 2026-10-21</small></div><div><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/SOURCES.md">证据来源</a><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/SECURITY.md">隐私与安全</a><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/CHANGELOG.md">更新记录</a><a href="https://metaver.vip/">作者官网</a><a href="https://www.a6no1.cn/">公司官网</a><a href="sources.html">来源工作台</a><button data-wechat type="button">微信 AIPMAndy</button></div></div><p class="wrap disclaimer">内容为公开信息与教学范式，不保证每个国家、账号或版本都具备相同功能。外部写入、支付、发信、招聘投递等操作必须由使用者独立核对。本站不采集表单数据。</p></footer>
+<footer lang="zh-CN" class="book-end"><div class="wrap foot"><div><b>MUSE ATLAS</b><small>© 2026 AI 酋长 Andy · 独立中文开源教程 · 核查 2026-10-21</small></div><div><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/SOURCES.md">证据来源</a><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/SECURITY.md">隐私与安全</a><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/CHANGELOG.md">更新记录</a><a href="https://metaver.vip/">作者官网</a><a href="https://www.a6no1.cn/">公司官网</a><a href="sources.html">来源工作台</a><button data-wechat type="button">微信 AIPMAndy</button></div></div><p class="wrap disclaimer">内容为公开信息与教学范式，不保证每个国家、账号或版本都具备相同功能。外部写入、支付、发信、招聘投递等操作必须由使用者独立核对。本站不采集表单数据。</p></footer>
 <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
-<div class="mobile-contact" aria-label="作者联系方式"><button type="button" data-wechat>微信 AIPMAndy · 复制</button><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">作者官网 ↗</a></div>
-<script src="assets/site.js" defer></script></body></html>
+
+</body></html>
