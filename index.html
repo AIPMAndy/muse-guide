@@ -81,6 +81,59 @@
   </div>
 </div>
   </section>
+  <section id="take-home" aria-labelledby="take-name" hidden>
+    <div class="book-in">
+      <p id="take-shared" hidden></p>
+      <div class="take-layout">
+        <div class="take-intro">
+          <div class="take-edition"><span id="take-type"></span><span aria-hidden="true"> / </span>ANDY</div>
+          <h2 id="take-name" tabindex="-1"></h2>
+          <p id="take-example"></p>
+          <button id="take-back" type="button" data-word="back"></button>
+        </div>
+        <div class="take-work">
+          <div class="take-row"><h3 data-word="check"></h3><span role="status" id="take-progress"></span></div>
+          <div class="take-checks">
+            <label><input type="checkbox"><span></span></label>
+            <label><input type="checkbox"><span></span></label>
+            <label><input type="checkbox"><span></span></label>
+          </div>
+          <div class="take-actions">
+            <button type="button" id="take-copy" class="take-main" data-word="copy"></button>
+            <button type="button" id="take-save" data-word="save"></button>
+            <button type="button" id="take-share" aria-describedby="take-safe" data-word="share"></button>
+          </div>
+          <p id="take-safe" data-word="safe"></p>
+        </div>
+      </div>
+      <details id="take-ask">
+        <summary><span data-word="prepare"></span><span id="take-scope"></span></summary>
+        <div class="take-layout">
+          <div class="take-info">
+            <h3 data-word="fit"></h3>
+            <p data-word="offer"></p>
+            <p data-word="privacy"></p>
+          </div>
+          <form id="take-form" method="dialog" novalidate autocomplete="off">
+            <label for="take-goal" data-word="goal"></label>
+            <textarea id="take-goal" rows="2" required minlength="6" maxlength="160" aria-describedby="take-error"></textarea>
+            <label for="take-issue" data-word="issue"></label>
+            <textarea id="take-issue" rows="2" required minlength="6" maxlength="160" aria-describedby="take-error"></textarea>
+            <p id="take-error" role="alert"></p>
+            <button type="submit" class="take-main" data-word="make"></button>
+            <div id="take-out" hidden>
+              <p id="take-note" tabindex="-1"></p>
+              <p data-word="next"></p>
+              <div class="take-actions">
+                <button type="button" id="take-copy-note" data-word="copyNote"></button>
+                <a id="take-consult" href="https://metaver.vip/services#consult" target="_blank" rel="noopener noreferrer" data-word="go"></a>
+              </div>
+            </div>
+          </form>
+        </div>
+      </details>
+    </div>
+  </section>
   <div class="colophon" id="andy-links">
     <div class="book-in">
       <span class="byline"><b>Andy</b> <span class="cn-text" lang="zh-CN">独立编写</span><span class="en-text" lang="en">Independent guide</span></span>

@@ -281,3 +281,64 @@ button.load-retry,button.search-again{display:block;min-height:44px;margin:12px 
   html:lang(en) .desk .shelf a{font-size:14px;padding-inline:2px}
 }
 #prompt-empty{text-wrap:balance}
+
+/* The worksheet inherits the handbook's ink, paper, type and accent. */
+.desk button#take-open {
+  grid-column:1/-1;position:relative;width:100%;min-height:46px;justify-content:space-between;
+  border-radius:0;border-block-start:1px solid color-mix(in srgb,currentColor 24%,transparent);
+  font:650 15px/1.45 var(--bodyface);text-align:left;text-wrap:balance;
+  color:#223d34;background:transparent;cursor:pointer;padding:12px 0 0
+}
+.desk button#take-open:after{content:'核对 3 项';font:12px var(--codeface);letter-spacing:.03em;white-space:nowrap}
+html:lang(en) .desk button#take-open:after{content:'3 checks'}
+.desk button#take-open:hover{text-decoration:underline;text-underline-offset:4px}
+.desk button#take-open:focus-visible{outline:2px solid currentColor!important;outline-offset:-2px;box-shadow:none}
+#take-home {font:500 16px/1.6 var(--bodyface);color:var(--type);background:var(--sheet);
+  padding-block:clamp(24px,4vw,58px);border-top:1px solid var(--hair);scroll-margin-top:76px;overflow-wrap:anywhere}
+#take-home[hidden],#take-home [hidden]{display:none!important}
+#take-home *{box-sizing:border-box}
+#take-home :is(h2,h3,p,form,details){margin:0;padding:0;border:0;background:none;color:inherit;box-shadow:none;max-width:none}
+#take-home .take-layout{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(28px,7vw,100px)}
+#take-home .take-intro{padding-inline-end:12px}
+#take-home .take-edition{color:var(--inkmark);font:600 13px/1.6 var(--codeface);letter-spacing:.065em}
+#take-home h2{font:650 clamp(27px,3vw,46px)/1.2 var(--bookface);letter-spacing:-.035em;text-wrap:balance;margin:14px 0}
+#take-home h3{font:650 20px/1.4 var(--bodyface)}
+#take-home :is(p,#take-example){font:500 16px/1.66 var(--bodyface);white-space:pre-line;color:var(--book-muted)}
+#take-home .take-row,#take-home .take-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+#take-home #take-progress{font:600 14px/1.5 var(--codeface);color:var(--inkmark)}
+#take-home .take-checks{margin:14px 0 20px;border-bottom:1px solid var(--hair)}
+#take-home .take-checks label{display:flex;min-height:52px;align-items:flex-start;border-top:1px solid var(--hair);padding-block:13px;gap:14px;cursor:pointer}
+#take-home label{font:500 16px/1.55 var(--bodyface);color:var(--type);margin:0}
+#take-home input[type=checkbox]{position:static;display:block;opacity:1;flex:none;width:20px;height:20px;min-height:0;appearance:auto;accent-color:var(--inkmark);margin:2px 0 0;cursor:pointer}
+#take-home :is(button,a){min-height:44px;padding:10px 15px;font:640 14px/1.45 var(--bodyface);border:1px solid var(--hair);border-radius:var(--edges,6px);color:var(--inkmark);cursor:pointer;background:none;display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;white-space:normal}
+#take-home .take-actions{justify-content:flex-start}
+#take-home :is(.take-main,#take-consult){color:var(--inverse);background:var(--inkmark);border-color:var(--inkmark)}
+#take-home #take-back{border:0;padding:7px 0;margin-top:10px}
+#take-home :is(button,a,summary):hover{text-decoration:underline;text-underline-offset:4px}
+#take-home #take-safe,#take-home .take-info p{font-size:14px;margin-top:12px}
+#take-home #take-shared{background:color-mix(in srgb,var(--inkmark) 9%,transparent);color:var(--type);border-left:3px solid var(--inkmark);padding:10px 14px;margin-bottom:22px;font-size:15px}
+#take-home #take-ask{margin-top:26px;border-top:1px solid var(--hair);border-radius:0}
+#take-home summary{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;cursor:pointer;min-height:54px;padding:14px 0;list-style:none;color:var(--inkmark);font:640 16px/1.5 var(--bodyface)}
+#take-home summary::-webkit-details-marker{display:none}
+#take-home summary:after{content:'+';margin-left:auto;font:22px/1 var(--bodyface)}
+#take-home details[open] summary:after{content:'−'}
+#take-home #take-scope{color:var(--book-muted);font-weight:500;font-size:14px}
+#take-home #take-ask .take-layout{margin-top:16px}
+#take-home textarea{display:block;width:100%;min-height:74px;resize:vertical;margin:7px 0 16px;padding:12px 14px;color:var(--type);border-radius:6px;border:1px solid var(--book-muted);background:var(--sheet);font:500 16px/1.5 var(--bodyface)}
+#take-home :is(input,textarea,button,summary,a,[tabindex]){scroll-margin-block:95px 24px}
+#take-home :is(button,summary,input,textarea,a,[tabindex]):focus-visible{outline:2px solid var(--inkmark)!important;outline-offset:3px;box-shadow:none}
+#take-home #take-error:not(:empty){color:var(--inkmark);font-weight:650;padding:0 0 14px}
+#take-home #take-note{color:var(--type);border-inline-start:3px solid var(--inkmark);padding:6px 16px;margin:20px 0;user-select:all}
+#take-home #take-out .take-actions{margin-top:16px}
+@media(max-width:820px){
+  #take-home .take-layout{grid-template-columns:minmax(0,1fr);gap:18px}
+  #take-home #take-scope{order:3;width:100%}
+  #take-home .take-intro{padding:0}
+  #take-home{scroll-margin-top:64px;padding-bottom:calc(26px + env(safe-area-inset-bottom))}
+}
+@media(max-width:500px){
+  #take-home .take-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #take-home #take-share{grid-column:1/-1}
+  #take-home :is(button,a){padding:10px}
+  .desk button#take-open{font-size:14px}
+}
