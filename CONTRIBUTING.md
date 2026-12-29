@@ -25,4 +25,4 @@ P0：个人数据泄露、安全误导、重要链接错误；P1：教程不可�
 python3 -m unittest discover -s tests -v
 ```
 
-维护者：AI 酋长 Andy · 微信 AIPMAndy · https://metaver.vip/
+维护者：AI酋长Andy · 微信 AIPMAndy · https://metaver.vip/

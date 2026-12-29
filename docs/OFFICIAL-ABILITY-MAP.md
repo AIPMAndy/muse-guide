@@ -46,4 +46,4 @@ Meta Muse 个人 AI Agent、Muse Code 编码助手、Muse Wonder 模型等属于
 
 不公开登录二维码、客户沟通、私人地址、完整账单、健康记录、身份凭证。针对付款、外发、删除、下单、发布行为应使用无真实权益损失的测试数据并保留逐次人工审批。
 
-作者：AI 酋长 Andy · 微信 AIPMAndy · 官网 https://metaver.vip/
+作者：AI酋长Andy · 微信 AIPMAndy · 官网 https://metaver.vip/

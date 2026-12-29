@@ -46,4 +46,4 @@
 [从零上手](../START-HERE.md) · [风险分级](../docs/SECURITY.md) · [资料源与核查制度](../docs/SOURCES.md)
 
 ---
-独立开源教程｜作者 **AI 酋长 Andy**｜微信 **AIPMAndy**｜官网 https://metaver.vip/｜咨询服务 https://metaver.vip/services
+独立开源教程｜作者 **AI酋长Andy**｜微信 **AIPMAndy**｜官网 https://metaver.vip/｜咨询服务 https://metaver.vip/services

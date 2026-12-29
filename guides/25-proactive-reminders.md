@@ -69,4 +69,4 @@
 
 ---
 
-**AI 酋长 Andy**｜微信 **AIPMAndy**｜官网 https://metaver.vip/ ｜咨询服务 https://metaver.vip/services
+**AI酋长Andy**｜微信 **AIPMAndy**｜官网 https://metaver.vip/ ｜咨询服务 https://metaver.vip/services

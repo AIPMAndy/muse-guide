@@ -31,4 +31,4 @@
 
 **下一阶段：** [30 天行动计划](PLAN-30-DAYS.md) · [60 条可复制指令](https://aipmandy.github.io/muse-guide/#library)
 
-作者 AI 酋长 Andy · 微信 AIPMAndy · 官网 https://metaver.vip/
+作者 AI酋长Andy · 微信 AIPMAndy · 官网 https://metaver.vip/

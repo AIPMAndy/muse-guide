@@ -1,8 +1,8 @@
 # Muse 保姆级使用攻略 · Muse Atlas
 
-> 这是 AI 酋长 Andy 编写的非官方 Meta Muse 个人 AI Agent 中文实战手册。适合想用 Muse 处理邮件、日历、调研、内容和求职任务的中文用户。它含 28 章实战、80 条任务指令、12 套 SOP 和安全检查，并标明风险边界。
+> 这是 AI酋长Andy 编写的非官方 Meta Muse 个人 AI Agent 中文实战手册。适合想用 Muse 处理邮件、日历、调研、内容和求职任务的中文用户。它含 28 章实战、80 条任务指令、12 套 SOP 和安全检查，并标明风险边界。
 
-作者：AI 酋长 Andy（Andy Liu，GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
+作者：AI酋长Andy（GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
 
 ## Docs
 

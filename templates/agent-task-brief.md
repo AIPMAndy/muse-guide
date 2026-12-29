@@ -31,4 +31,4 @@
 ## 6. 失败与交接
 失败后不能盲目重试有副作用动作。报告已执行步骤、真实外部系统状态、错误信息及下一次安全恢复步骤。
 
-作者 AI 酋长 Andy · 微信 AIPMAndy · https://metaver.vip/
+作者 AI酋长Andy · 微信 AIPMAndy · https://metaver.vip/

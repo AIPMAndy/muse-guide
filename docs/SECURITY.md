@@ -60,4 +60,4 @@
 
 **本项目自身**：全部工具在本地浏览器运算，无账号登录、无后端追踪。别把个人敏感信息粘贴到本站表单或 GitHub Issue。
 
-作者：AI 酋长 Andy · 微信 AIPMAndy · 官网 https://metaver.vip/
+作者：AI酋长Andy · 微信 AIPMAndy · 官网 https://metaver.vip/

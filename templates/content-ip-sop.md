@@ -19,4 +19,4 @@
 - 是否把广告披露、肖像/配乐版权和平台规则忽略掉？
 - 业务私域信息是否以平台允许方式处理？
 
-作者：AI 酋长 Andy · https://metaver.vip/
+作者：AI酋长Andy · https://metaver.vip/
