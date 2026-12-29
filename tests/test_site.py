@@ -23,9 +23,10 @@ class TestMuseAtlas(unittest.TestCase):
    with self.subTest(path=p):self.assertTrue((ROOT/p).exists(),p)
  def test_paths_and_anchor_targets(self):
   for link in self.parser.refs:
+   if link.startswith('?'): link='index.html'+link
    if link.startswith('#'): self.assertIn(link[1:],self.parser.ids,link)
    elif link.startswith(('https://','http://','mailto:','tel:')): continue
-   else: self.assertTrue((ROOT/link.split('#')[0]).is_file(),link)
+   else: self.assertTrue((ROOT/link.split('#')[0].split('?')[0]).is_file(),link)
  def test_card_counts_and_uniqueness(self):
   d=self.data
   self.assertEqual(len(d['chapters']),28)
