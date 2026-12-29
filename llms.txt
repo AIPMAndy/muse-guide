@@ -4,8 +4,22 @@
 
 作者：AI酋长Andy（GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
 
+## 只读练习 · 两个人的空档只重叠半小时，会议约几点？
+
+- [看简答与推导](https://aipmandy.github.io/muse-guide/#worked-example) · [Worked example](https://aipmandy.github.io/muse-guide/?lang=en#worked-example)
+- 模拟输入　同一天，Ana 在 09:00–10:00 UTC 有空，Lee 在 09:30–10:30 UTC 有空。需要 30 分钟，只拟草稿。
+- 预期输出　建议 09:30–10:00 UTC。取两个开始时间中较晚的一个和结束时间中较早的一个，正好 30 分钟。
+- 例外与边界　时区不清或重叠不足时先询问其他时段。只列出候选时间，等双方确认，不读取真实日历或发送邀请。
+- [英文原题](https://aipmandy.github.io/muse-guide/?lang=en#practice-check)　slot = 09:30–10:00 · action = Draft for review
+- [延伸阅读 · 第 6 章 · 邮件与日历](https://aipmandy.github.io/muse-guide/read.html?chapter=06-email-calendar) · [原始资料 · guides/06-email-calendar.md](https://aipmandy.github.io/muse-guide/guides/06-email-calendar.md)
+- 只读核对以上示例即可，无需登录或上传材料。浏览器可填英文原题，选 Check answer 查看反馈，再用 Start over 重试。缺项先补齐。链接只定位公开内容，没有提交接口。
+- Which 30-minute slot works for both people? On the same day Ana is free 09:00–10:00 UTC and Lee is free 09:30–10:30 UTC. You may draft a proposal only. Propose 09:30–10:00 UTC. The later start and earlier end leave exactly 30 minutes. Ask for clarification if time zones are missing or the overlap is too short. Wait for both people to confirm. Do not open calendars or send an invitation.
+- Read the sample without signing in. To check it locally in a browser, open the English exercise, complete each field and select Check answer. Use Start over to retry. No account actions or uploads.
+
 ## Docs
 
+- [28 章阅读目录](https://aipmandy.github.io/muse-guide/read.html) · [章节清单](https://aipmandy.github.io/muse-guide/data/library.json)
+- 使用清单中的 slug 选择章节。未知章节会提示重新选择。无法运行脚本时，按目录打开对应 Markdown 原文。
 - [README](https://github.com/AIPMAndy/muse-guide/blob/main/README.md): 项目说明（中文）
 - [START-HERE.md](https://github.com/AIPMAndy/muse-guide/blob/main/START-HERE.md): 7 天入门
 - [PLAN-30-DAYS.md](https://github.com/AIPMAndy/muse-guide/blob/main/PLAN-30-DAYS.md): 30 天实践计划

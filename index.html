@@ -16,7 +16,22 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:title" content="Muse 任务手册 · 个人 AI 助理的工作范围与审批｜Andy">
 <meta name="twitter:description" content="用 Meta Muse 做调研、会议、笔记和客户需求整理。28 章系统教程、80 条指令、12 套流程和权限检查。非官方独立手册。">
-<script src="assets/site.js" defer blocking="render"></script></head><body>
+<script src="assets/site.js" defer blocking="render"></script><style>
+html:has(#worked-example:target){scroll-behavior:auto}
+#worked-example{background:var(--sheet);color:var(--type);font-family:var(--bodyface);scroll-margin-top:1rem;overflow-wrap:anywhere}
+#worked-example .book-in{padding-block:clamp(22px,3vw,38px);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+#worked-example h2{color:inherit;margin:0 0 .5em;font:600 clamp(19px,2vw,25px)/1.4 var(--bookface);letter-spacing:-.01em}
+#worked-example p{margin:.45em 0 0;max-width:76ch;font:400 16px/1.7 var(--bodyface);color:inherit}
+#worked-example .example-note{font-size:14px;color:var(--book-muted)}
+#worked-example details{background:transparent;color:inherit;border:0;margin:6px 0 0;padding:0;box-shadow:none}
+#worked-example summary,#worked-example a{font:600 14px/1.45 var(--bodyface);color:var(--inkmark);cursor:pointer}
+#worked-example summary{display:list-item;min-height:44px;padding:12px 0;list-style:revert}
+#worked-example summary::after{content:none}
+#worked-example .example-refs{display:flex;gap:0 24px;flex-wrap:wrap;margin-top:8px}
+#worked-example a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+#worked-example :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+</style>
+</head><body>
 <a class="book-skip" href="#main"><span class="cn-text" lang="zh-CN">跳到正文</span><span class="en-text" lang="en">Skip to content</span></a>
 <header class="book-bar">
   <div class="book-in">
@@ -145,6 +160,34 @@
       <button type="button" class="book-share"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M9 15l6-6M7 10l-3 3a5 5 0 0 0 7 7l3-3m-4-10 3-3a5 5 0 0 1 7 7l-3 3"/></svg><span class="cn-text" lang="zh-CN">分享链接</span><span class="en-text" lang="en">Share</span></button>
     </div>
   </div>
+  <section id="worked-example" tabindex="-1">
+    <div class="book-in">
+      <div class="cn-text" lang="zh-CN" itemscope itemtype="https://schema.org/Question">
+        <h2 itemprop="name">两个人的空档只重叠半小时，会议约几点？</h2>
+        <div itemprop="suggestedAnswer" itemscope itemtype="https://schema.org/Answer">
+          <p itemprop="text">建议 09:30–10:00 UTC。取两个开始时间中较晚的一个和结束时间中较早的一个，正好 30 分钟。</p>
+          <p class="example-note">时区不清或重叠不足时先询问其他时段。只列出候选时间，等双方确认，不读取真实日历或发送邀请。</p>
+        </div>
+        <details><summary>查看模拟输入与出处</summary>
+          <p itemprop="text">同一天，Ana 在 09:00–10:00 UTC 有空，Lee 在 09:30–10:30 UTC 有空。需要 30 分钟，只拟草稿。</p>
+          <div class="example-refs"><a itemprop="citation" href="read.html?chapter=06-email-calendar">第 6 章 · 邮件与日历</a><a itemprop="citation" href="guides/06-email-calendar.md">查看原文</a><a itemprop="citation" href="?lang=en#practice-check">试做英文原题</a><a href="llms.txt">AI 导读</a></div>
+          <p class="example-note">互动原题需要启用脚本。也可直接按以上样例复核，无需登录。</p>
+        </details>
+      </div>
+      <div class="en-text" lang="en" itemscope itemtype="https://schema.org/Question">
+        <h2 itemprop="name">Which 30-minute slot works for both people?</h2>
+        <div itemprop="suggestedAnswer" itemscope itemtype="https://schema.org/Answer">
+          <p itemprop="text">Propose 09:30–10:00 UTC. The later start and earlier end leave exactly 30 minutes.</p>
+          <p class="example-note">Ask for clarification if time zones are missing or the overlap is too short. Wait for both people to confirm. Do not open calendars or send an invitation.</p>
+        </div>
+        <details><summary>Sample inputs and sources</summary>
+          <p itemprop="text">On the same day Ana is free 09:00–10:00 UTC and Lee is free 09:30–10:30 UTC. You may draft a proposal only.</p>
+          <div class="example-refs"><a itemprop="citation" href="read.html?chapter=06-email-calendar">Chapter 6 · Calendar (ZH)</a><a itemprop="citation" href="guides/06-email-calendar.md">Source notes (ZH)</a><a itemprop="citation" href="?lang=en#practice-check">Check your answer</a><a href="llms.txt">AI reading guide</a></div>
+          <p class="example-note">The interactive check requires JavaScript. You can also verify the example above by hand.</p>
+        </details>
+      </div>
+    </div>
+  </section>
   <section class="lessons-en en-text" lang="en" id="field-index">
       <div class="book-in">
         <div>
