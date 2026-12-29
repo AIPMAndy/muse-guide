@@ -8,13 +8,13 @@
 **171 页 · A5 手机阅读版 · 可点击目录 · 1.05 MB**  
 整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
 
-**作者与服务（广告）**：AI 酋长 Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
+**作者与服务（广告）**：AI酋长Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
 <!-- andy-pdf-edition:end -->
 
 > **一套可验证、能更新、带风险边界的 Meta Muse 个人 AI Agent 中文实战知识库。**  
 > 版本 `v3.0.0` · 内容核查 `2026-10-21` · 独立编辑项目，**非 Meta 官方**。
 
-**作者 AI 酋长 Andy** · 微信 **`AIPMAndy`** · 官网 **[metaver.vip](https://metaver.vip/)** · [求职咨询 / AI 陪跑](https://metaver.vip/services)
+**作者 AI酋长Andy** · 微信 **`AIPMAndy`** · 官网 **[metaver.vip](https://metaver.vip/)** · [求职咨询 / AI 陪跑](https://metaver.vip/services)
 
 [![Muse Atlas 原创封面](assets/cover.svg)](https://aipmandy.github.io/muse-guide/)
 
@@ -22,9 +22,9 @@
 
 > **使用前确认**：本教程针对 Meta 2026 年推出的 **Muse 个人 Agent**，不是 Muse Code 编码助手，也不是 Muse Wonder 模型 API。不同地区、设备、账号和版本可能存在功能差异。本项目不提供非官方绕过限制的安装与授权方法。
 
-> **TL;DR｜一句话**：这是 AI 酋长 Andy 编写的非官方 Meta Muse 个人 AI Agent 中文实战手册。适合想用 Muse 处理邮件、日历、调研、内容和求职任务的中文用户。它含 28 章实战、80 条任务指令、12 套 SOP 和安全检查，并标明风险边界。
+> **TL;DR｜一句话**：这是 AI酋长Andy 编写的非官方 Meta Muse 个人 AI Agent 中文实战手册。适合想用 Muse 处理邮件、日历、调研、内容和求职任务的中文用户。它含 28 章实战、80 条任务指令、12 套 SOP 和安全检查，并标明风险边界。
 >
-> 作者：AI 酋长 Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
+> 作者：AI酋长Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
 ## 项目有什么
 
@@ -167,7 +167,7 @@ Meta 2026 年推出的 Muse 个人 Agent，不是 Muse Code 编码助手，也�
 
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
 
 可以找我聊求职咨询、AI 增长和副业陪跑，服务范围和费用先沟通确认。详见 [咨询与 AI 陪跑](https://metaver.vip/services)。
 
