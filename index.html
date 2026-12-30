@@ -271,4 +271,24 @@ Lee   09:30–10:30 UTC</span>
 <footer lang="zh-CN" class="book-end"><div class="wrap foot"><div><b>MUSE ATLAS</b><small>© 2026 AI酋长Andy · 独立中文开源教程 · 核查 2026-10-21</small></div><div><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/SOURCES.md">证据来源</a><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/SECURITY.md">隐私与安全</a><a href="https://github.com/AIPMAndy/muse-guide/blob/main/docs/CHANGELOG.md">更新记录</a><a href="https://metaver.vip/">作者官网</a><a href="https://www.a6no1.cn/">公司官网</a><a href="sources.html">来源工作台</a><button data-wechat type="button">微信 AIPMAndy</button></div></div><p class="wrap disclaimer">内容为公开信息与教学范式，不保证每个国家、账号或版本都具备相同功能。外部写入、支付、发信、招聘投递等操作必须由使用者独立核对。本站不采集表单数据。</p></footer>
 <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
+<script data-aw="pv-v1">
+(() => {
+ if (location.origin!=='https://aipmandy.github.io' || top!==self || window.__awVisible || navigator.doNotTrack==='1' || navigator.globalPrivacyControl || navigator.webdriver) return;
+ const path='/muse-guide/';
+ if (path==='/' ? !['/','/index.html'].includes(location.pathname) : !location.pathname.startsWith(path)) return;
+ window.__awVisible=true;
+ let sent=false;
+ function show(){
+  if(sent || document.visibilityState!=='visible' || document.prerendering)return;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+   if(sent || document.visibilityState!=='visible' || document.prerendering)return;
+   sent=true;
+   document.removeEventListener('visibilitychange',show);
+   fetch('https://metaver.vip/api/analytics/collect',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify({type:'PAGE_VIEW',path,target:'pages:visible-v1'})}).catch(()=>{});
+  }));
+ }
+ document.addEventListener('visibilitychange',show);
+ show();
+})();
+</script>
 </body></html>
